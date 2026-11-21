@@ -1,0 +1,11 @@
+# Local Supabase configuration
+supabase-config.js
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+.vscode/
